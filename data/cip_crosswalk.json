@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "nces_target_standard": "CIP-2020",
+  "reviewed_by": "Institutional Research & ML Engineering (Demo Governance)",
+  "review_date": "2026-12-19",
+  "policy": "Only apply mappings listed here. Unmapped unknown CIP4 codes must NEVER be guessed by an LLM; they fall back to 2-digit CIP family benchmarks and raise a UNSEEN_CIP4_CODE flag.",
+  "mappings": {
+    "4301": {
+      "canonical_cip4": "4304",
+      "canonical_description": "Security Science and Technology",
+      "rationale": "NCES CIP 2010 -> 2020 alignment: legacy partner cybersecurity/information assurance programs reported under Criminal Justice & Corrections (4301) map to canonical Security Science & Technology (4304)."
+    },
+    "1104": {
+      "canonical_cip4": "1101",
+      "canonical_description": "Computer and Information Sciences, General",
+      "rationale": "Consolidates legacy partner Information Science/Studies (1104) alias into canonical 1101 for cross-institution program benchmarking."
+    },
+    "5212": {
+      "canonical_cip4": "1110",
+      "canonical_description": "Computer/Information Technology Administration and Management",
+      "rationale": "Aligns partner-specific Management Information Systems (5212) technical track with IT Administration & Management (1110) for unified skill-to-value comparison."
+    },
+    "5116": {
+      "canonical_cip4": "5138",
+      "canonical_description": "Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing",
+      "rationale": "Historical NCES CIP 2000/2010 nursing code (5116) retired and replaced by 5138; retained for legacy partner transcript/program imports."
+    }
+  }
+}

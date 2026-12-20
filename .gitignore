@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+.venv/
+
+# Large cached datasets & generated artifacts
+data/.cache/
+pipeline/roi_training_pipeline.yaml
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+EOF

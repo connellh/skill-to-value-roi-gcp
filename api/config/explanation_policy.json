@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "default_locale": "en",
+  "supported_locales": ["en", "es"],
+  "earnings_horizon_years": 4,
+  "earnings_rounding_increment_usd": 100,
+  "min_explanation_chars": 20,
+  "max_llm_attempts": 2,
+  "llm_temperature": 0.0,
+  "llm_max_output_tokens": 240,
+  "locales": {
+    "en": {
+      "language_name": "English",
+      "credential_labels": {
+        "1": "Undergraduate Certificate",
+        "2": "Associate's Degree",
+        "3": "Bachelor's Degree",
+        "4": "Post-baccalaureate Certificate",
+        "5": "Master's Degree",
+        "6": "Doctoral Degree",
+        "7": "Professional Doctoral Degree",
+        "8": "Graduate or Professional Certificate"
+      },
+      "forbidden_number_words": [
+        "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+        "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
+        "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty",
+        "sixty", "seventy", "eighty", "ninety", "hundred", "hundreds", "thousand",
+        "thousands", "million", "millions", "billion", "billions", "trillion",
+        "dozen", "dozens", "half", "halves", "quarter", "quarters", "third", "thirds",
+        "double", "doubled", "triple", "tripled", "quadruple", "twice", "thrice",
+        "first", "second", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth",
+        "tenth", "twofold", "threefold", "fourfold", "fivefold", "tenfold"
+      ],
+      "fallback_templates": {
+        "base": "For this {credential_desc} in {program_name} at a {institution_control} institution, projected median earnings at {earnings_horizon_years_fmt} years post-completion are {predicted_earnings_4yr_fmt}.",
+        "debt_zero": " With an estimated program debt of {median_debt_fmt} ({debt_to_earnings_pct_fmt} of projected annual earnings), this scenario reflects no federal student loan debt.",
+        "debt_positive": " With an estimated program debt of {median_debt_fmt}, the debt-to-earnings ratio is {debt_to_earnings_pct_fmt}.",
+        "benchmark": " For reference, the national median for similar programs is {national_median_earnings_4yr_fmt}.",
+        "anomaly_caveat": " Note: This estimate triggered a statistical data-quality advisory and should be reviewed with an academic or financial advisor before making decisions."
+      }
+    },
+    "es": {
+      "language_name": "Spanish",
+      "credential_labels": {
+        "1": "Certificado Universitario",
+        "2": "Título de Asociado",
+        "3": "Licenciatura",
+        "4": "Certificado Post-Licenciatura",
+        "5": "Maestría",
+        "6": "Doctorado",
+        "7": "Doctorado Profesional",
+        "8": "Certificado de Posgrado"
+      },
+      "forbidden_number_words": [
+        "cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve",
+        "diez", "once", "doce", "trece", "catorce", "quince", "veinte", "treinta",
+        "cuarenta", "cincuenta", "sesenta", "setenta", "ochenta", "noventa", "cien",
+        "ciento", "cientos", "mil", "miles", "millon", "millones", "mitad", "cuarto",
+        "tercio", "doble", "triple", "cuadruple", "primero", "primera", "segundo",
+        "segunda", "tercero", "tercera", "cuarto", "cuarta", "quinto", "quinta"
+      ],
+      "fallback_templates": {
+        "base": "Para este programa ({credential_desc}) en {program_name} en una institución de tipo {institution_control}, los ingresos medianos proyectados a los {earnings_horizon_years_fmt} años de completar el programa son {predicted_earnings_4yr_fmt}.",
+        "debt_zero": " Con una deuda estimada del programa de {median_debt_fmt} ({debt_to_earnings_pct_fmt} de los ingresos anuales proyectados), este escenario refleja ausencia de deuda estudiantil federal.",
+        "debt_positive": " Con una deuda estimada del programa de {median_debt_fmt}, la relación deuda-ingresos es de {debt_to_earnings_pct_fmt}.",
+        "benchmark": " Como referencia, la mediana nacional para programas similares es {national_median_earnings_4yr_fmt}.",
+        "anomaly_caveat": " Nota: Esta estimación activó una advertencia estadística de calidad de datos y debe revisarse con un asesor académico o financiero antes de tomar decisiones."
+      }
+    }
+  }
+}

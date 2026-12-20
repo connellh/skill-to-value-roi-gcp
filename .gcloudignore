@@ -1,0 +1,12 @@
+# Explicitly keep build context minimal, fast, and secret-free
+.git/
+.gitignore
+.venv/
+.env
+data/
+pipeline/
+scripts/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/

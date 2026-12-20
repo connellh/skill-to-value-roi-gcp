@@ -1,0 +1,29 @@
+name: CI — Guardrail Tests & Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight test & lint dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest ruff pydantic google-genai
+
+      - name: Run ruff lint check
+        run: ruff check shared/anomaly.py api/guardrail.py api/llm_explainer.py tests/test_guardrail.py
+
+      - name: Run pytest zero-tolerance guardrail suite
+        run: pytest -v tests/test_guardrail.py
