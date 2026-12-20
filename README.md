@@ -16,6 +16,17 @@ A production-style Google Cloud ML and Generative AI platform built as an engine
 | **Security & FERPA Oversight** | Cloud Run `--no-allow-unauthenticated` (edge IAM), least-privilege SAs (`sa-prediction-api` has zero BigQuery access), zero-PII structured Cloud Logging (`prediction_audit`) | Unauthenticated requests blocked with **HTTP 403**; ~615 ms authenticated end-to-end latency |
 | **Strict Cost Engineering** | Scale-to-zero Cloud Run (`min=0`, `max=1`), in-process Registry artifact loading, gross-spend GCP budget alerts, automated `scripts/teardown_gcp.sh` | Built & verified end-to-end for **< $0.20 out-of-pocket** (`$0.00/mo` idle) |
 
+## Live Platform Screenshots
+
+### 1. Verified Gemini Explanation & Authorized Numeric Allowlist
+![Verified ROI Prediction](docs/assets/dashboard-verified.png)
+
+### 2. Statistical Anomaly Detection & Fail-Closed Deterministic Fallback
+![Anomaly Fail-Closed Fallback](docs/assets/dashboard-fallback.png)
+
+### 3. Zero-PII Structured Cloud Logging Audit Trail
+![Cloud Logging Audit Trail](docs/assets/cloud-logging-audit.png)
+
 ---
 
 ## Architecture Overview
